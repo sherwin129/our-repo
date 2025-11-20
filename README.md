@@ -33,27 +33,27 @@ The **Transaction Processing System** is a simple Laravel-based web application 
 
 ## **Installation Instructions**
 
-###1. Clone the Project
-###2. Install Dependencies
-####- composer install
-####- npm install
-###3. Copy Environment File & Generate Key
-###4. Configure Database
-####-Edit the .env file and update:
-###5. Then run migrations.
-###6. Run the Application
-###7. Access the system at:
-####http://127.0.0.1:8000
+1. Clone the Project
+2. Install Dependencies
+- composer install
+- npm install
+3. Copy Environment File & Generate Key
+4. Configure Database
+-Edit the .env file and update:
+5. Then run migrations.
+6. Run the Application
+7. Access the system at:
+-http://127.0.0.1:8000
 
 ## **Usage**
-###- Go to the Students page.
-###- Click Add Student to register a new student.
-###- View the list of students on the main table.
-###- Click a student’s name to view detailed info.
-###- Use Edit or Delete for updates or removal.
+- Go to the Students page.
+- Click Add Student to register a new student.
+- View the list of students on the main table.
+- Click a student’s name to view detailed info.
+- Use Edit or Delete for updates or removal.
 
-##Screenshots or Code Snippets
-###index.blade.php - code snippet
+## **Screenshots or Code Snippets**
+- index.blade.php - code snippet
 ```php
 @extends('layouts.app')
 
@@ -91,7 +91,7 @@ The **Transaction Processing System** is a simple Laravel-based web application 
 </table>
 @endsection
 ```
-###create.blade.php - code snippet
+- create.blade.php - code snippet
 ```php
 @extends('layouts.app')
 
@@ -126,7 +126,7 @@ The **Transaction Processing System** is a simple Laravel-based web application 
 <a href="{{ route('students.index') }}" style="display:inline-block; margin-top:1rem; color:#2d3748;">Back to Students</a>
 @endsection
 ```
-###edit.blade.php - code snippet
+- edit.blade.php - code snippet
 ```php
 @extends('layouts.app')
 
@@ -164,7 +164,7 @@ The **Transaction Processing System** is a simple Laravel-based web application 
 @endsection
 ```
 
-###show.blade.php - code snippet
+- show.blade.php - code snippet
 ```php
 @extends('layouts.app')
 
@@ -177,11 +177,11 @@ The **Transaction Processing System** is a simple Laravel-based web application 
 
 @endsection
 ```
-## License
+## **License**
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
 
-## Contributors
+## **Contributors**
 
 Sherwin Dimaano - Developer
 
