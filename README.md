@@ -31,7 +31,7 @@ The **Transaction Processing System** is a simple Laravel-based web application 
 - Delete Student: Remove a student from the system (with confirmation).  
 - Section Relationship: Each student is linked to a section (if available).
 
-## **🛠 Installation Instructions**
+## **Installation Instructions**
 
 ###1. Clone the Project
 ###2. Install Dependencies
@@ -45,7 +45,7 @@ The **Transaction Processing System** is a simple Laravel-based web application 
 ###7. Access the system at:
 ####http://127.0.0.1:8000
 
-##Usage
+## **Usage**
 ###- Go to the Students page.
 ###- Click Add Student to register a new student.
 ###- View the list of students on the main table.
